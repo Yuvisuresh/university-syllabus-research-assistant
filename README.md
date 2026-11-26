@@ -28,6 +28,5 @@ An automated Streamlit web application that searches, extracts, and verifies uni
 ## 🌐 Live Dashboard
 👉 **[Launch University Syllabus Research Assistant](https://streamlit.app)**
 
-### Dashboard Preview
-![App Dashboard](dashboard.png)
+
 
